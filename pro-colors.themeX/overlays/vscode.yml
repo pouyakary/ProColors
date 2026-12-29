@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KhashayarDanesh/themeX/return-of-adapters/schemas/overlay.v1.json
 # What only the Visual Studio Code extension needs. Colors here win over the ones
 # themeX derives from theme.yml. The files in vscode/ are copied as they are.
 schema: themex/overlay/v1

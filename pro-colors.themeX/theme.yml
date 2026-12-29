@@ -1,4 +1,6 @@
 ---
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KhashayarDanesh/themeX/return-of-adapters/schemas/theme.v1.json
+
 # # Kary Pro Colors - A Color Theme for
 # Code and Other Things # Copyright (C)
 # 2015-present Pouya Kary <kary@gnu.org>

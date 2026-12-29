@@ -39,6 +39,15 @@ Output goes to `builds/vscode`, `builds/obsidian` and `builds/plasma`.
 
 The extension has its own version, in `overlays/vscode.yml`.
 
+### Edit the theme
+The first lines of `theme.yml` and `overlays/vscode.yml` link to themeX's JSON schemas. In VS Code, the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) uses them to complete keys and mark mistakes.
+
+The schemas do not check that a color such as `.blue` exists. For that, run:
+
+```sh
+themex test pro-colors.themeX
+```
+
 ### Install the VS Code theme
 Packaging the extension needs [Node.js](https://nodejs.org):
 
