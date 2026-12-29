@@ -25,6 +25,9 @@ __Pro Colors__ is a theme designed in the most careful manners for harmony and h
 
 ![Screenshot of Kary Pro Colors](https://user-images.githubusercontent.com/2157285/130625266-e6e6c071-ec36-430a-a034-3d153e8f3f18.png)
 
+[Build and install from source](development.md)
+
+<br>
 
 ## First-class Language Support
 __Pro Colors__ supports a big range of languages very good. It fully implements the [TextMate's tmTheme colors](https://www.sublimetext.com/docs/3/color_schemes_tmtheme.html) so all of the languages are supported, but Pro Colors provides first-class support for these languages, First-class support means that each token of the language grammar has it's own unique Pro Colors custom coloring, making sure all tokens are colored and the overall experience is harmonized and legible.
