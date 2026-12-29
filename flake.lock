@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1798465808,
+        "narHash": "sha256-5MIUMnEVzI7fB5zVYtp7fVQCyDzDlwexov826oEZs/E=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "themex": "themex"
+      }
+    },
+    "themex": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798544359,
+        "narHash": "sha256-PvwL4IjgdXYf/OE6BKlAe81rE6dyBSuub1EQCGwx18c=",
+        "owner": "KhashayarDanesh",
+        "repo": "themeX",
+        "rev": "56653ba2bf91331bb7bf2f62cf8bc9f6e18f5f1e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "KhashayarDanesh",
+        "repo": "themeX",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

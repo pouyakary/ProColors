@@ -1,4 +1,6 @@
 ---
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KhashayarDanesh/themeX/return-of-adapters/schemas/theme.v1.json
+
 # # Kary Pro Colors - A Color Theme for
 # Code and Other Things # Copyright (C)
 # 2015-present Pouya Kary <kary@gnu.org>
@@ -30,6 +32,12 @@ version: 15.1.0
 description: A very carefully designed theme for your eyes to enjoy.
 author: Pouya Kary
 colorSpaceName: sRGB
+title: Kary Pro Colors
+id: org.karyfoundation.procolors
+license: GPL-3.0-or-later
+name: theme-karyfoundation-themes
+publisher: karyfoundation
+repository: https://github.com/pouyakary/ProColors
 
 # MARK: Themes
 
@@ -54,6 +62,22 @@ themes:
       lineHighlight: E7F0F7
       selection: CFF0F9
       comment: .comment
+    interface:
+      window:
+        background: F1F1F1
+        raised: F6F6F6
+        border: E5E5E5
+        text: 616161
+        mutedText: AAAAAA
+      highlight:
+        background: E2EEFA
+        text: .blue
+      statusBar:
+        background: 57893A
+        text: C7E2B7
+      navigation:
+        folder: .orange
+        activeTab: .orange
 
   - name: Kary Pro Colors - Dark
     uuid: c156815c-3cb2-4fcd-87c5-384015652e88
@@ -75,6 +99,22 @@ themes:
       lineHighlight: 242424
       selection: 133853
       comment: .comment
+    interface:
+      window:
+        background: 171717
+        raised: 202020
+        border: 282828
+        text: A3A3A3
+        mutedText: 7A7A7A
+      highlight:
+        background: 392620
+        text: AED1FF
+      statusBar:
+        background: 356326
+        text: 70CF50
+      navigation:
+        folder: .orange
+        activeTab: .green
 
 # MARK: General
 
@@ -724,6 +764,10 @@ rules:
   - name: JavaScript/TypeScript Constants
     scope: variable.other.constant
     color: .blue
+
+  - name: JavaScript Rest Operator
+    scope: keyword.operator.rest
+    color: .green
 
   # MARK: TypeScript
 
@@ -2311,6 +2355,121 @@ rules:
     scope: comment.text.idf
     color: .orange
 
+  # MARK: Ini
+
+  - name: INI Section
+    scope: entity.name.section.group-title.ini
+    color: .orange
+    bold: true
+
+  - name: INI Key
+    scope: keyword.other.definition.ini
+    color: .blue
+
+  - name: INI Punctuation
+    scopes:
+      - punctuation.definition.entity.ini
+      - punctuation.separator.key-value.ini
+    color: .gray
+
+  # MARK: Toml
+
+  - name: TOML Table
+    scopes:
+      - support.type.property-name.table.toml
+      - support.type.property-name.array.toml
+    color: .orange
+    bold: true
+
+  - name: TOML Key
+    scope: support.type.property-name.toml
+    color: .blue
+
+  - name: TOML Boolean
+    scope: constant.language.boolean.toml
+    color: .pink
+
+  - name: TOML Date and Time
+    scope: constant.other.time
+    color: .orange
+
+  - name: TOML Punctuation
+    scopes:
+      - punctuation.definition.table.toml
+      - punctuation.definition.array.table.toml
+      - punctuation.definition.array.toml
+      - punctuation.definition.table.inline.toml
+      - punctuation.eq.toml
+      - punctuation.separator.array.toml
+      - punctuation.separator.dot.toml
+      - punctuation.separator.table.inline.toml
+    color: .gray
+
+  # MARK: Nix
+
+  - name: Nix Attribute Name
+    scopes:
+      - entity.other.attribute-name.single.nix
+      - entity.other.attribute-name.multipart.nix
+    color: .blue
+
+  - name: Nix Builtin Function
+    scope: support.function.nix
+    color: .red
+
+  - name: Nix Path and URL
+    scopes:
+      - string.unquoted.path.nix
+      - string.unquoted.spath.nix
+      - string.unquoted.url.nix
+    color: .orange
+
+  - name: Nix Interpolation
+    scopes:
+      - punctuation.section.embedded.begin.nix
+      - punctuation.section.embedded.end.nix
+    color: .pink
+
+  - name: Nix Punctuation
+    scopes:
+      - keyword.operator.bind.nix
+      - punctuation.terminator.bind.nix
+      - punctuation.terminator.inherit.nix
+      - punctuation.definition.attrset.nix
+      - punctuation.definition.attrset-or-function.nix
+      - punctuation.definition.list.nix
+      - punctuation.definition.function.nix
+    color: .gray
+
+  # MARK: Shell Script
+
+  - name: Shell Command
+    scope: entity.name.command.shell
+    color: .red
+
+  - name: Shell Builtin
+    scope: support.function.builtin.shell
+    color: .orange
+
+  - name: Shell Option
+    scope: constant.other.option
+    color: .orange
+
+  - name: Shell Argument
+    scope: string.unquoted.argument.shell
+    color: .blue
+
+  - name: Shell Special Variable
+    scope: variable.language.special.shell
+    color: .green
+
+  - name: Shell Variable Punctuation
+    scopes:
+      - punctuation.definition.variable.shell
+      - punctuation.section.bracket.curly.variable.begin.shell
+      - punctuation.section.bracket.curly.variable.end.shell
+    color: .pink
+
   # MARK: Punctuations
 
   - name: Punctuations
@@ -2336,8 +2495,10 @@ rules:
       - punctuation.cpp
       - punctuation.definition.arguments.begin.bracket.round.coffee
       - punctuation.definition.arguments.begin.python
+      - punctuation.definition.arguments.begin.swift
       - punctuation.definition.arguments.end.bracket.round.coffee
       - punctuation.definition.arguments.end.python
+      - punctuation.definition.arguments.end.swift
       - punctuation.definition.array.begin.applescript
       - punctuation.definition.array.begin.bracket.square.coffee
       - punctuation.definition.array.end.applescript
@@ -2477,6 +2638,44 @@ rules:
       - punctuation.terminator.statement
       - punctuation.terminator.statement.c
     color: .gray
+
+  # MARK: Zig
+
+  - name: Zig Keyword Storage
+    scope: keyword.storage.zig
+    color: .orange
+
+  - name: Zig Integer Type
+    scope: keyword.type.integer.zig
+    color: .green
+
+  - name: Zig Types
+    scope: keyword.type.zig
+    color: .green
+
+  # MARK: ShaderLab
+
+  - name: ShaderLab Source
+    scopes:
+      - source.shaderlab
+      - source.shader
+    color: .blue
+
+  - name: ShaderLab Structure
+    scope: storage.type.structure.shaderlab
+    color: .red
+
+  - name: ShaderLab Property Name
+    scope: support.type.propertyname.shaderlab
+    color: .orange
+
+  - name: ShaderLab Declaration
+    scope: support.variable.declaration.shaderlab
+    color: .orange
+
+  - name: ShaderLab Type
+    scope: support.type.basic.shaderlab
+    color: .green
 
   # MARK: Comming At Last
 
