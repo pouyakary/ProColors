@@ -29,12 +29,22 @@ themex pro-colors.themeX
 
 Output goes to `builds/vscode`, `builds/obsidian` and `builds/plasma`.
 
+### What goes where
+| File                                    | Contents                                                          |
+|:----------------------------------------|:------------------------------------------------------------------|
+| `pro-colors.themeX/theme.yml`           | Colors and syntax rules shared by every target                    |
+| `pro-colors.themeX/overlays/vscode.yml` | Window colors and extension metadata that only VS Code needs      |
+| `pro-colors.themeX/overlays/vscode/`    | Files copied into the extension: icons, README, changelog, license |
+| `tools/icon-builder.mjs`                | Generates `icons-pro-colors.json`. Run it after changing its lists |
+
+The extension has its own version, in `overlays/vscode.yml`.
+
 ### Install the VS Code theme
 Packaging the extension needs [Node.js](https://nodejs.org):
 
 ```sh
 cd builds/vscode
-npx @vscode/vsce package --skip-license
+npx @vscode/vsce package
 code --install-extension *.vsix
 ```
 

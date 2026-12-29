@@ -42,7 +42,10 @@
       devShells = forAllSystems (
         system: pkgs: {
           default = pkgs.mkShell {
-            packages = [ themex.packages.${system}.default ];
+            packages = [ 
+              themex.packages.${system}.default 
+              pkgs.nodejs_24
+            ];
           };
         }
       );

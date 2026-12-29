@@ -763,6 +763,10 @@ rules:
     scope: variable.other.constant
     color: .blue
 
+  - name: JavaScript Rest Operator
+    scope: keyword.operator.rest
+    color: .green
+
   # MARK: TypeScript
 
   - name: TypeScript Namespace declaration
@@ -2489,8 +2493,10 @@ rules:
       - punctuation.cpp
       - punctuation.definition.arguments.begin.bracket.round.coffee
       - punctuation.definition.arguments.begin.python
+      - punctuation.definition.arguments.begin.swift
       - punctuation.definition.arguments.end.bracket.round.coffee
       - punctuation.definition.arguments.end.python
+      - punctuation.definition.arguments.end.swift
       - punctuation.definition.array.begin.applescript
       - punctuation.definition.array.begin.bracket.square.coffee
       - punctuation.definition.array.end.applescript
@@ -2630,6 +2636,44 @@ rules:
       - punctuation.terminator.statement
       - punctuation.terminator.statement.c
     color: .gray
+
+  # MARK: Zig
+
+  - name: Zig Keyword Storage
+    scope: keyword.storage.zig
+    color: .orange
+
+  - name: Zig Integer Type
+    scope: keyword.type.integer.zig
+    color: .green
+
+  - name: Zig Types
+    scope: keyword.type.zig
+    color: .green
+
+  # MARK: ShaderLab
+
+  - name: ShaderLab Source
+    scopes:
+      - source.shaderlab
+      - source.shader
+    color: .blue
+
+  - name: ShaderLab Structure
+    scope: storage.type.structure.shaderlab
+    color: .red
+
+  - name: ShaderLab Property Name
+    scope: support.type.propertyname.shaderlab
+    color: .orange
+
+  - name: ShaderLab Declaration
+    scope: support.variable.declaration.shaderlab
+    color: .orange
+
+  - name: ShaderLab Type
+    scope: support.type.basic.shaderlab
+    color: .green
 
   # MARK: Comming At Last
 

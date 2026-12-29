@@ -19,9 +19,7 @@ stdenvNoCC.mkDerivation {
 
   src = lib.fileset.toSource {
     root = ../.;
-    fileset = lib.fileset.unions [
-      ../pro-colors.themeX/theme.yml
-    ];
+    fileset = ../pro-colors.themeX;
   };
 
   strictDeps = true;
